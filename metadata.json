@@ -1,0 +1,6 @@
+{
+  "name": "VaaniLift",
+  "description": "Speak in Your Language. Grow in English. A voice-first English communication practice application for Indian college students.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
